@@ -1,0 +1,7 @@
+{
+  "mount_id": "webcam_vertical_140mm_v1",
+  "laser_above_camera_mm": 140.0,
+  "laser_right_of_camera_mm": 0.0,
+  "target_distance_mm": 1200.0,
+  "target_geometry": "fixed_plane"
+}
